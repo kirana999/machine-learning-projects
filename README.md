@@ -20,3 +20,9 @@ machine-learning-projects/
 │   ├── README.md
 │   └── ... (notebook/code genre & mood Spotify)
 └── README.md
+
+## 👥 10. Team Members
+**Kelompok 5**
+1. **NIM:** 241572010014
+2. **NIM:** 241572010021
+3. **NIM:** 251572010010
