@@ -25,6 +25,7 @@ machine-learning-projects/
 │   ├── README.md
 │   └── ... (notebook/code genre & mood Spotify)
 └── README.md
+```
 
 ## 🛠️ Teknologi & Library
 - **Bahasa:** Python
